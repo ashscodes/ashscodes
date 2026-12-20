@@ -1,18 +1,35 @@
 # Hi 👋
 
-Hi, I'm Ash, a Software Engineer/Developer based in Manchester, UK. Feel free to '@' me if you have any ideas or projects you'd like to collaborate on.
+I'm Ash, a Software Engineer based in Manchester, UK. Feel free to @ me if you have any ideas or projects you'd like to collaborate on.
 
 ## About Ash
 
-I am currently working with, learning more about and :heart:'ing [Go](https://go.dev/), but can also be found never far from my first love, [.NET](https://dotnet.microsoft.com/en-us/).
+I'm currently working with, learning more about and ❤️'ing [Go](https://go.dev/), but can also be found never far from my first love, [.NET](https://dotnet.microsoft.com/).
 
-I currently use Go at work to build APIs for a major site that is prominent in the UK and expanding in to more countries and regions by the day.
+I use Go professionally to build APIs for a major UK website with an expanding international presence.
 
-### My Key Skills
+## Projects
 
-- C# | PowerShell | JavaScript / TypeScript | Go | .NET Core | ASP.NET Core | React | xUnit | Pester | REST
-- Cloud (Azure) | MS Graph | Automation | Infrastructure | Backend | Frontend | Cross-Platform | SQL | NoSQL | Agile
-- English (Native), Russian (Advanced), Spanish (Lower Intermediate), and French (Basic conversation)
+### [validator](https://github.com/ashscodes/validator)
+
+A lightweight, dependency-free Go module for composable string parsing, typed validation and transformations.
+
+Built using Go generics, with inspectable errors, fuzz testing, benchmarks and practical HTTP and configuration examples.
+
+[Documentation](https://pkg.go.dev/github.com/ashscodes/validator) · [Releases](https://github.com/ashscodes/validator/releases)
+
+## My Key Skills
+
+- **Languages:** Go, C#, PowerShell, JavaScript, TypeScript
+- **Frameworks:** .NET, ASP.NET Core, React
+- **Testing:** xUnit, Pester, Go testing
+- **Cloud & Infrastructure:** Azure, Microsoft Graph, Automation
+- **Development:** REST APIs, Backend, Frontend, Cross-Platform
+- **Databases:** SQL, NoSQL
+
+## Languages
+
+English (Native), Russian (Advanced), Spanish (Lower Intermediate) and French (Basic conversation).
 
 <!--
 **ashscodes/ashscodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
