@@ -18,6 +18,8 @@ Built using Go generics, with inspectable errors, fuzz testing, benchmarks and p
 
 [Documentation](https://pkg.go.dev/github.com/ashscodes/validator) · [Releases](https://github.com/ashscodes/validator/releases)
 
+---
+
 ### [clinq](https://github.com/ashscodes/clinq)
 
 Bringing a little of my love for .NET to Go with a LINQ-inspired streaming query engine for JSON and other structured data.
