@@ -6,6 +6,8 @@ I currently write [Go](https://go.dev) professionally, building services at scal
 
 I enjoy solving interesting technical problems, exploring how things work and building useful things that make people's lives easier.
 
+---
+
 ## Interests
 
 - Developer tooling and reusable libraries
@@ -14,6 +16,8 @@ I enjoy solving interesting technical problems, exploring how things work and bu
 - Ephemeral infrastructure and automation
 - Integration testing and software quality
 - Performance, correctness and API design
+
+---
 
 ## Projects
 
@@ -33,6 +37,8 @@ Features a custom lexer, Pratt parser, expression compiler, reusable execution p
 
 Currently in development using the Go standard library, with extensive testing and performance benchmarks.
 
+---
+
 ## Technical background
 
 | Area | Technologies and experience |
@@ -43,6 +49,8 @@ Currently in development using the Go standard library, with extensive testing a
 | Frameworks | .NET, ASP.NET Core, React |
 | Testing | Go testing, xUnit, Pester, integration testing |
 | Data | SQL, NoSQL |
+
+---
 
 ## Beyond code
 
