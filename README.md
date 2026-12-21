@@ -1,55 +1,56 @@
-# Hi 👋
+# Hi, I'm Ash 👋
 
-I'm Ash, a Software Engineer based in Manchester, UK. Feel free to @ me if you have any ideas or projects you'd like to collaborate on.
+I'm a software engineer based in Manchester, UK, with a background in software development, infrastructure engineering and automation.
 
-## About Ash
+I currently write [Go](https://go.dev) professionally, building services at scale, although I'm never far from my first love, [.NET](https://dotnet.microsoft.com).
 
-I'm currently working with, learning more about and ❤️'ing [Go](https://go.dev/), but can also be found never far from my first love, [.NET](https://dotnet.microsoft.com/).
+I enjoy solving interesting technical problems, exploring how things work and building useful things that make people's lives easier.
 
-I use Go professionally to build APIs for a major UK website with an expanding international presence.
+## Interests
+
+- Developer tooling and reusable libraries
+- Language processing, parsers and query engines
+- Concurrent systems and streaming data
+- Ephemeral infrastructure and automation
+- Integration testing and software quality
+- Performance, correctness and API design
 
 ## Projects
 
 ### [validator](https://github.com/ashscodes/validator)
 
-A lightweight, dependency-free Go module for composable string parsing, typed validation and transformations.
+A lightweight, dependency-free Go library for composable parsing, typed validation and transformations.
 
-Built using Go generics, with inspectable errors, fuzz testing, benchmarks and practical HTTP and configuration examples.
+Built using Go generics, with inspectable errors, fuzz testing, benchmarks and practical application examples.
 
 [Documentation](https://pkg.go.dev/github.com/ashscodes/validator) · [Releases](https://github.com/ashscodes/validator/releases)
-
----
 
 ### [clinq](https://github.com/ashscodes/clinq)
 
 Bringing a little of my love for .NET to Go with a LINQ-inspired streaming query engine for JSON and other structured data.
 
-Currently in development, with a custom lexer, Pratt expression parser, expression compiler and extensive unit and fuzz testing.
+Features a custom lexer, Pratt parser, expression compiler, reusable execution plans and a concurrent streaming executor with cancellation and backpressure.
 
-## My Key Skills
+Currently in development using the Go standard library, with extensive testing and performance benchmarks.
 
-- **Languages:** Go, C#, PowerShell, JavaScript, TypeScript
-- **Frameworks:** .NET, ASP.NET Core, React
-- **Testing:** xUnit, Pester, Go testing
-- **Cloud & Infrastructure:** Azure, Microsoft Graph, Automation
-- **Development:** REST APIs, Backend, Frontend, Cross-Platform
-- **Databases:** SQL, NoSQL
+## Technical background
 
-## Languages
+| Area | Technologies and experience |
+|---|---|
+| Languages | Go, C#, PowerShell, TypeScript, JavaScript |
+| Backend | REST APIs, concurrency, service integration |
+| Infrastructure | Azure, automation, containerised environments |
+| Frameworks | .NET, ASP.NET Core, React |
+| Testing | Go testing, xUnit, Pester, integration testing |
+| Data | SQL, NoSQL |
 
-English (Native), Russian (Advanced), Spanish (Lower Intermediate) and French (Basic conversation).
+## Beyond code
 
-<!--
-**ashscodes/ashscodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I have a particular interest in languages, linguistics, history and science.
 
-Here are some ideas to get you started:
+- English — Native
+- Russian — Advanced
+- Spanish — Lower intermediate
+- French — Basic conversation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Always happy to discuss interesting ideas, technical challenges or potential collaborations.
