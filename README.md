@@ -31,11 +31,13 @@ Built using Go generics, with inspectable errors, fuzz testing, benchmarks and p
 
 ### [clinq](https://github.com/ashscodes/clinq)
 
-Bringing a little of my love for .NET to Go with a LINQ-inspired streaming query engine for JSON and other structured data.
+Bringing a little of my love for .NET to Go with a LINQ-inspired streaming query engine, available as a command-line tool and embeddable Go library.
 
-Features a custom lexer, Pratt parser, expression compiler, reusable execution plans and a concurrent streaming executor with cancellation and backpressure.
+Features a custom lexer, Pratt parser, expression compiler, reusable query plans, precision-aware numeric operations and a concurrent streaming executor supporting filtering, projection, ordering and aggregation.
 
-Currently in development using the Go standard library, with extensive testing and performance benchmarks.
+Built entirely with the Go standard library, with extensive unit, integration and fuzz testing, cross-platform CI and reproducible performance benchmarks.
+
+[Query language](https://github.com/ashscodes/clinq/blob/main/docs/language.md) · [Architecture](https://github.com/ashscodes/clinq/blob/main/docs/architecture.md) · [Performance](https://github.com/ashscodes/clinq/blob/main/docs/performance.md)
 
 ---
 
