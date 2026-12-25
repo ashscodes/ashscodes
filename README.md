@@ -21,6 +21,16 @@ I enjoy solving interesting technical problems, exploring how things work and bu
 
 ## Projects
 
+### [clinq](https://github.com/ashscodes/clinq)
+
+Bringing a little of my love for .NET to Go with a LINQ-inspired streaming query engine for structured data, available as a command-line tool and embeddable Go library.
+
+Features a custom lexer, Pratt parser, expression compiler, reusable query plans, precision-aware numeric operations and concurrent stream processing. Supports JSON and JSON Lines, with extensible input and output adapters.
+
+Built entirely with the Go standard library, with extensive unit, integration and fuzz testing, reproducible performance benchmarks and cross-platform binary releases.
+
+[Documentation](https://pkg.go.dev/github.com/ashscodes/clinq) · [Releases](https://github.com/ashscodes/clinq/releases) · [Query language](https://github.com/ashscodes/clinq/blob/main/docs/language.md) · [Architecture](https://github.com/ashscodes/clinq/blob/main/docs/architecture.md) · [Performance](https://github.com/ashscodes/clinq/blob/main/docs/performance.md)
+
 ### [validator](https://github.com/ashscodes/validator)
 
 A lightweight, dependency-free Go library for composable parsing, typed validation and transformations.
@@ -28,16 +38,6 @@ A lightweight, dependency-free Go library for composable parsing, typed validati
 Built using Go generics, with inspectable errors, fuzz testing, benchmarks and practical application examples.
 
 [Documentation](https://pkg.go.dev/github.com/ashscodes/validator) · [Releases](https://github.com/ashscodes/validator/releases)
-
-### [clinq](https://github.com/ashscodes/clinq)
-
-Bringing a little of my love for .NET to Go with a LINQ-inspired streaming query engine, available as a command-line tool and embeddable Go library.
-
-Features a custom lexer, Pratt parser, expression compiler, reusable query plans, precision-aware numeric operations and a concurrent streaming executor supporting filtering, projection, ordering and aggregation.
-
-Built entirely with the Go standard library, with extensive unit, integration and fuzz testing, cross-platform CI and reproducible performance benchmarks.
-
-[Query language](https://github.com/ashscodes/clinq/blob/main/docs/language.md) · [Architecture](https://github.com/ashscodes/clinq/blob/main/docs/architecture.md) · [Performance](https://github.com/ashscodes/clinq/blob/main/docs/performance.md)
 
 ---
 
