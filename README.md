@@ -31,6 +31,16 @@ Built entirely with the Go standard library, with extensive unit, integration an
 
 [Documentation](https://pkg.go.dev/github.com/ashscodes/clinq) · [Releases](https://github.com/ashscodes/clinq/releases) · [Query language](https://github.com/ashscodes/clinq/blob/main/docs/language.md) · [Architecture](https://github.com/ashscodes/clinq/blob/main/docs/architecture.md) · [Performance](https://github.com/ashscodes/clinq/blob/main/docs/performance.md)
 
+### [mischief](https://github.com/ashscodes/mischief)
+
+A lightweight, dependency-free Go library for deterministic HTTP failure simulation and client resilience testing.
+
+Built on real HTTP connections, with a composable API for configuring dependency failures, recovery scenarios and per-route request counting.
+
+Designed to make retry behaviour, cancellation, concurrency and idempotency easier to test without mocking client implementations.
+
+Currently in development towards v0.1.0.
+
 ### [validator](https://github.com/ashscodes/validator)
 
 A lightweight, dependency-free Go library for composable parsing, typed validation and transformations.
@@ -43,14 +53,16 @@ Built using Go generics, with inspectable errors, fuzz testing, benchmarks and p
 
 ## Technical background
 
-| Area | Technologies and experience |
+| Area | Technologies & Experience |
 |---|---|
-| Languages | Go, C#, PowerShell, TypeScript, JavaScript |
-| Backend | REST APIs, concurrency, service integration |
-| Infrastructure | Azure, automation, containerised environments |
-| Frameworks | .NET, ASP.NET Core, React |
-| Testing | Go testing, xUnit, Pester, integration testing |
-| Data | SQL, NoSQL |
+| Languages | Go, C#, PowerShell, SQL |
+| Backend Engineering | .NET, REST APIs, concurrency, streaming pipelines, service integration |
+| Cloud | Microsoft Azure, Google Cloud Platform (GCP) |
+| Databases | SQL Server, PostgreSQL, Google Cloud Spanner |
+| Messaging & Event Streaming | Apache Kafka |
+| Stream Processing | Apache Flink, Flink SQL |
+| Testing & Quality | Go testing, xUnit, Pester, integration testing, fuzz testing, resilience testing |
+| Infrastructure & Automation | Docker, CI/CD, infrastructure automation, ephemeral test environments |
 
 ---
 
