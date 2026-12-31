@@ -33,11 +33,11 @@ Built entirely with the Go standard library, with extensive unit, integration an
 
 ### [mischief](https://github.com/ashscodes/mischief)
 
-A lightweight, dependency-free Go library for deterministic HTTP failure simulation and client resilience testing.
+A lightweight, dependency-free Go library for deterministic HTTP simulation and client resilience testing.
 
-Built on real HTTP connections, with a composable API for configuring dependency failures, recovery scenarios and per-route request counting.
+Built on real HTTP connections, with a composable API for failure injection, cancellable delays, ordered response sequences, custom headers, raw bodies, and JSON and XML responses.
 
-Designed to make retry behaviour, cancellation, concurrency and idempotency easier to test without mocking client implementations.
+Designed to test retry behaviour, timeouts, cancellation and concurrent request handling without mocking client implementations.
 
 Currently in development towards v0.1.0.
 
