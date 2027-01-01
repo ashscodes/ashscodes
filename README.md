@@ -55,14 +55,15 @@ Built using Go generics, with inspectable errors, fuzz testing, benchmarks and p
 
 | Area | Technologies & Experience |
 |---|---|
-| Languages | Go, C#, PowerShell, SQL |
-| Backend Engineering | .NET, REST APIs, concurrency, streaming pipelines, service integration |
+| Languages | Go, C#, PowerShell, Python, TypeScript, JavaScript |
+| Frameworks | .NET, ASP.NET Core, React |
+| Backend Engineering | REST APIs, concurrency, streaming pipelines, service integration |
 | Cloud | Microsoft Azure, Google Cloud Platform (GCP) |
-| Databases | SQL Server, PostgreSQL, Google Cloud Spanner |
+| Infrastructure & Automation | Docker, CI/CD, infrastructure automation, containerised environments, ephemeral test environments |
 | Messaging & Event Streaming | Apache Kafka |
 | Stream Processing | Apache Flink, Flink SQL |
+| Data & Databases | SQL, NoSQL, SQL Server, PostgreSQL, Google Cloud Spanner |
 | Testing & Quality | Go testing, xUnit, Pester, integration testing, fuzz testing, resilience testing |
-| Infrastructure & Automation | Docker, CI/CD, infrastructure automation, ephemeral test environments |
 
 ---
 
